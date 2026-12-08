@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy – LLM</title>
+    <style>
+      body {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 40px 22px 80px;
+        font: 16px/1.65 system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+        color: #1b2230;
+        background: #fff;
+      }
+      h1 {
+        font-size: 28px;
+        line-height: 1.25;
+        margin-bottom: 4px;
+      }
+      h2 {
+        font-size: 20px;
+        margin-top: 34px;
+      }
+      .muted {
+        color: #687182;
+      }
+      li {
+        margin-bottom: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Privacy Policy – LLM</h1>
+    <p class="muted">Last updated: December 2026</p>
+
+    <p>
+      <strong>LLM</strong> is an open-source Chrome extension that automates repetitive browser work: opening pages, clicking, typing,
+      extracting data, reading and writing Google Sheets, sending Telegram messages… You build the workflows inside the extension and they
+      run in your own Chrome.
+    </p>
+
+    <h2>Where data is stored</h2>
+    <p>
+      Everything is stored <strong>locally in Chrome on your computer</strong>. The developer runs no server that receives your data and
+      cannot see it:
+    </p>
+    <ul>
+      <li>The <strong>workflows</strong> you create, their <strong>run history</strong> and step results (kept up to 14 days).</li>
+      <li>
+        <strong>Service keys</strong> you enter (for example a Telegram bot token, a Google service account key or API keys): encrypted
+        before they are stored, never shown again and never included in backups.
+      </li>
+      <li>
+        <strong>Website content</strong>, only when one of <em>your</em> workflows asks for it (for example the text or link of elements
+        you selected), and the <strong>URL and title</strong> of the tab being automated.
+      </li>
+      <li><strong>Screenshots</strong>, only when a workflow contains a screenshot step.</li>
+      <li><strong>Selectors</strong> you pick with the element picker, so you can copy them.</li>
+    </ul>
+
+    <h2>Where data goes</h2>
+    <ul>
+      <li>
+        Only to <strong>the services your own workflows call</strong>, such as Google Sheets, Telegram or the address you enter in an HTTP
+        step, and only while a workflow runs.
+      </li>
+      <li>
+        An <strong>AI step</strong> sends what you put in it (its text, the data you insert and any picture or PDF you attach) to the AI
+        service of the key you chose: OpenAI, Anthropic, Google, OpenRouter or a server you name. That service handles it under its own
+        terms.
+      </li>
+      <li>
+        If <strong>you choose to connect the extension to an LLM server</strong> (optional, usually self-hosted by your team), workflows on
+        that server can drive your browser and receive the data their steps ask for. You can disconnect at any time.
+      </li>
+      <li>Never to the developer or any other third party. No ads, no analytics, no sale or sharing of data.</li>
+      <li>
+        No remote code: all code that runs on web pages is bundled in the package. Code you write yourself in a "Code" step runs in a
+        sandboxed interpreter bundled with the extension, without network or page access.
+      </li>
+      <li>The extension acts on web pages only while one of your workflows runs, or when you open the element picker yourself.</li>
+    </ul>
+
+    <h2>Removing data</h2>
+    <p>
+      Delete workflows or keys inside LLM. Uninstalling the extension removes all of its data from the browser; use "Settings → Download
+      backup" first if you want to keep your workflows.
+    </p>
+
+    <h2>Contact</h2>
+    <p>Questions: <strong>[lelyminh18@gmail.com]</strong></p>
+  </body>
+</html>
